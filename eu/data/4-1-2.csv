@@ -1,17 +1,121 @@
-Year,Series,Hezkuntza-maila,Units,Value
-2016,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Behe-mailako bigarren hezkuntza,%,95.5
-2022,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Behe-mailako bigarren hezkuntza,%,94.9
-2020,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Behe-mailako bigarren hezkuntza,%,99.4
-2015,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Behe-mailako bigarren hezkuntza,%,94.7
-2021,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Behe-mailako bigarren hezkuntza,%,98.1
-2019,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Behe-mailako bigarren hezkuntza,%,97.0
-2018,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Behe-mailako bigarren hezkuntza,%,95.2
-2017,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Behe-mailako bigarren hezkuntza,%,96.0
-2016,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Goi-mailako bigarren hezkuntza,%,79.1
-2018,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Goi-mailako bigarren hezkuntza,%,80.9
-2019,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Goi-mailako bigarren hezkuntza,%,82.7
-2020,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Goi-mailako bigarren hezkuntza,%,81.5
-2021,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Goi-mailako bigarren hezkuntza,%,82.9
-2015,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Goi-mailako bigarren hezkuntza,%,79.4
-2017,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Goi-mailako bigarren hezkuntza,%,77.9
-2022,Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza),Goi-mailako bigarren hezkuntza,%,84.7
+Year,Series,Sexua,Lurralde historikoa,Units,Value
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,,%,95.2
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,,%,98.1
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,,%,95.4
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,,%,94.8
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,,%,94.2
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,1.0,%,95.5
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,1.0,%,90.7
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,1.0,%,98.5
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,1.0,%,96.2
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,1.0,%,95.6
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,48.0,%,94.9
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,48.0,%,96.3
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,48.0,%,93.5
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,48.0,%,94.2
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,48.0,%,97.8
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,20.0,%,96.1
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,20.0,%,96.6
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,20.0,%,94.8
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,20.0,%,94.0
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),,20.0,%,98.5
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,,%,97.6
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,,%,98.1
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,,%,95.7
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,,%,94.1
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,,%,95.6
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,1.0,%,98.6
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,1.0,%,99.4
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,1.0,%,89.4
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,1.0,%,97.9
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,1.0,%,95.5
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,48.0,%,97.4
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,48.0,%,96.9
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,48.0,%,94.1
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,48.0,%,97.3
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,48.0,%,94.3
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,20.0,%,97.7
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,20.0,%,91.9
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,20.0,%,97.9
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,20.0,%,98.8
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Emakumea,20.0,%,96.3
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,,%,94.3
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,,%,95.2
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,,%,98.2
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,,%,94.0
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,,%,92.9
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,1.0,%,92.0
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,1.0,%,97.6
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,1.0,%,94.7
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,1.0,%,91.9
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,1.0,%,95.6
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,48.0,%,95.8
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,48.0,%,91.1
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,48.0,%,98.3
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,48.0,%,92.7
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,48.0,%,95.7
+2021,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,20.0,%,98.3
+2024,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,20.0,%,95.8
+2023,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,20.0,%,93.4
+2025,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,20.0,%,94.6
+2022,Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria),Gizona,20.0,%,95.3
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,,%,96.9
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,,%,96.6
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,,%,98.2
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,,%,98.4
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,,%,96.4
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,1.0,%,95.1
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,1.0,%,96.5
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,1.0,%,99.8
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,1.0,%,96.1
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,1.0,%,98.4
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,48.0,%,98.4
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,48.0,%,98.5
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,48.0,%,95.7
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,48.0,%,95.8
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,48.0,%,96.8
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,20.0,%,98.0
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,20.0,%,97.3
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,20.0,%,96.8
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,20.0,%,97.8
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),,20.0,%,99.2
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,,%,97.9
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,,%,96.6
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,,%,96.7
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,,%,97.5
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,,%,97.6
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,1.0,%,92.4
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,1.0,%,95.5
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,1.0,%,99.6
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,1.0,%,96.8
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,1.0,%,98.1
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,48.0,%,98.8
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,48.0,%,97.7
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,48.0,%,96.9
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,48.0,%,96.0
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,48.0,%,97.6
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,20.0,%,98.9
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,20.0,%,96.2
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,20.0,%,97.6
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,20.0,%,96.4
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Emakumea,20.0,%,98.0
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,,%,96.2
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,,%,97.2
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,,%,98.7
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,,%,95.8
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,,%,98.9
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,1.0,%,96.3
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,1.0,%,94.8
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,1.0,%,98.8
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,1.0,%,100.0
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,1.0,%,99.5
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,48.0,%,96.8
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,48.0,%,99.2
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,48.0,%,98.3
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,48.0,%,93.9
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,48.0,%,95.6
+2022,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,20.0,%,98.4
+2023,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,20.0,%,98.0
+2024,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,20.0,%,98.0
+2025,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,20.0,%,97.2
+2021,Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria),Gizona,20.0,%,99.5

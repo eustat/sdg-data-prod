@@ -20,23 +20,37 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Tasa de finalización (educación secundaria inferior y educación secundaria superior)",
+                "Tasa de finalización de la primera etapa de enseñanza secundaria (población de 18 a 20 años)",
+                "Tasa de finalización de la segunda etapa de enseñanza secundaria (población de 20 a 22 años)",
                 ""
               ]
             },
             "title": "Serie"
           },
           {
-            "name": "Educacion",
+            "name": "Sexo",
             "type": "string",
             "constraints": {
               "enum": [
-                "Secundaria inferior",
-                "Secundaria superior",
+                "Mujer",
+                "Hombre",
                 ""
               ]
             },
-            "title": "Nivel educativo"
+            "title": "Sexo"
+          },
+          {
+            "name": "Territorio",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "1.0",
+                "48.0",
+                "20.0",
+                ""
+              ]
+            },
+            "title": "Territorio histórico"
           },
           {
             "name": "Units",

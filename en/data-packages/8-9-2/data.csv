@@ -1,1 +1,385 @@
-Year,Value
+Year,Series,Sex,Province,Units,Value
+2020,Number of employed persons in the tourism industries,,,Thousands of employed persons,97.5
+2024,Number of employed persons in the tourism industries,,,Thousands of employed persons,115.7
+2017,Number of employed persons in the tourism industries,,,Thousands of employed persons,94.0
+2011,Number of employed persons in the tourism industries,,,Thousands of employed persons,85.5
+2022,Number of employed persons in the tourism industries,,,Thousands of employed persons,92.7
+2012,Number of employed persons in the tourism industries,,,Thousands of employed persons,78.1
+2023,Number of employed persons in the tourism industries,,,Thousands of employed persons,100.8
+2010,Number of employed persons in the tourism industries,,,Thousands of employed persons,90.6
+2016,Number of employed persons in the tourism industries,,,Thousands of employed persons,86.9
+2019,Number of employed persons in the tourism industries,,,Thousands of employed persons,99.4
+2018,Number of employed persons in the tourism industries,,,Thousands of employed persons,91.7
+2021,Number of employed persons in the tourism industries,,,Thousands of employed persons,89.4
+2015,Number of employed persons in the tourism industries,,,Thousands of employed persons,89.6
+2013,Number of employed persons in the tourism industries,,,Thousands of employed persons,82.3
+2025,Number of employed persons in the tourism industries,,,Thousands of employed persons,112.1
+2014,Number of employed persons in the tourism industries,,,Thousands of employed persons,89.2
+2024,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,15.2
+2019,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,13.9
+2014,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,12.6
+2013,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,13.2
+2021,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,14.5
+2023,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,13.8
+2018,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,12.3
+2011,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,10.4
+2012,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,12.2
+2020,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,15.6
+2022,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,12.4
+2010,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,11.0
+2025,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,15.9
+2015,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,10.0
+2016,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,9.4
+2017,Number of employed persons in the tourism industries,,Araba/Álava,Thousands of employed persons,11.7
+2012,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,43.0
+2010,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,48.6
+2015,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,49.4
+2011,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,46.4
+2013,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,42.8
+2023,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,54.3
+2017,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,51.9
+2020,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,47.6
+2018,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,49.6
+2021,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,43.8
+2024,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,61.0
+2016,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,48.9
+2025,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,59.0
+2014,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,44.8
+2019,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,50.8
+2022,Number of employed persons in the tourism industries,,Bizkaia,Thousands of employed persons,52.0
+2016,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,28.6
+2023,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,32.8
+2018,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,29.9
+2011,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,28.7
+2021,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,31.1
+2019,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,34.7
+2017,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,30.5
+2020,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,34.4
+2015,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,30.1
+2010,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,31.0
+2012,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,22.9
+2014,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,31.8
+2024,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,39.5
+2022,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,28.2
+2013,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,26.2
+2025,Number of employed persons in the tourism industries,,Gipuzkoa,Thousands of employed persons,37.1
+2024,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,57.1
+2015,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,42.8
+2014,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,46.4
+2018,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,43.1
+2021,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,43.0
+2010,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,44.2
+2011,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,41.8
+2017,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,42.5
+2020,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,47.1
+2016,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,38.5
+2023,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,50.4
+2012,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,39.8
+2019,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,47.3
+2013,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,43.7
+2025,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,53.8
+2022,Number of employed persons in the tourism industries,Female,,Thousands of employed persons,44.6
+2023,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,6.6
+2015,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,4.6
+2016,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,4.1
+2022,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,6.0
+2019,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,6.3
+2012,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,6.7
+2020,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,7.6
+2021,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,7.5
+2010,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,6.3
+2024,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,7.6
+2014,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,6.0
+2025,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,7.6
+2017,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,6.1
+2013,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,7.2
+2018,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,6.0
+2011,Number of employed persons in the tourism industries,Female,Araba/Álava,Thousands of employed persons,5.4
+2012,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,21.9
+2024,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,28.1
+2025,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,27.5
+2010,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,21.7
+2021,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,19.5
+2017,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,22.3
+2013,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,22.0
+2019,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,24.0
+2022,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,23.7
+2023,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,26.1
+2015,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,22.9
+2016,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,20.9
+2018,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,23.0
+2011,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,21.7
+2014,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,23.3
+2020,Number of employed persons in the tourism industries,Female,Bizkaia,Thousands of employed persons,23.2
+2023,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,17.7
+2017,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,14.1
+2011,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,14.6
+2025,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,18.7
+2022,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,14.9
+2024,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,21.4
+2021,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,16.0
+2015,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,15.3
+2018,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,14.1
+2016,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,13.5
+2012,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,11.1
+2010,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,16.2
+2013,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,14.5
+2019,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,16.9
+2020,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,16.3
+2014,Number of employed persons in the tourism industries,Female,Gipuzkoa,Thousands of employed persons,17.1
+2020,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,50.4
+2012,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,38.3
+2010,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,46.4
+2013,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,38.6
+2011,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,43.7
+2015,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,46.8
+2017,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,51.5
+2014,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,42.8
+2024,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,58.6
+2022,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,48.1
+2019,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,52.1
+2018,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,48.6
+2021,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,46.4
+2016,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,48.3
+2025,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,58.3
+2023,Number of employed persons in the tourism industries,Male,,Thousands of employed persons,50.5
+2025,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,8.3
+2021,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,7.0
+2019,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,7.5
+2022,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,6.5
+2013,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,6.1
+2017,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,5.5
+2012,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,5.5
+2010,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,4.7
+2011,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,4.9
+2016,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,5.2
+2015,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,5.4
+2024,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,7.6
+2018,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,6.3
+2020,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,8.0
+2023,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,7.1
+2014,Number of employed persons in the tourism industries,Male,Araba/Álava,Thousands of employed persons,6.7
+2017,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,29.6
+2023,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,28.2
+2019,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,26.8
+2020,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,24.4
+2010,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,26.9
+2011,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,24.7
+2013,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,20.8
+2015,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,26.5
+2018,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,26.6
+2021,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,24.2
+2025,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,31.6
+2022,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,28.3
+2014,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,21.4
+2012,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,21.1
+2016,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,28.0
+2024,Number of employed persons in the tourism industries,Male,Bizkaia,Thousands of employed persons,32.8
+2023,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,15.1
+2025,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,18.4
+2024,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,18.2
+2017,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,16.4
+2016,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,15.1
+2014,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,14.7
+2011,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,14.1
+2010,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,14.8
+2012,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,11.8
+2013,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,11.7
+2015,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,14.8
+2018,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,15.7
+2019,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,17.7
+2020,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,18.0
+2021,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,15.2
+2022,Number of employed persons in the tourism industries,Male,Gipuzkoa,Thousands of employed persons,13.3
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,9.5
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,11.1
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,9.2
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,8.7
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,11.6
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,10.2
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,9.7
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,9.8
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,9.6
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,10.5
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,9.6
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,10.1
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,10.3
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,10.5
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,9.3
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,,%,10.0
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,7.8
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,9.4
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,10.0
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,7.4
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,6.9
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,9.0
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,9.6
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,7.4
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,8.4
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,10.1
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,8.6
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,10.0
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,10.2
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,9.3
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,11.0
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Araba/Álava,%,8.6
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,10.8
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,10.9
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,12.0
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,9.8
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,10.5
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,10.0
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,10.0
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,9.4
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,10.7
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,10.4
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,9.3
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,9.1
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,11.4
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,10.0
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,10.5
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Bizkaia,%,10.3
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,7.6
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,8.8
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,9.5
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,9.6
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,10.7
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,11.0
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,8.8
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,10.1
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,10.0
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,10.1
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,11.0
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,9.9
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,9.3
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,9.9
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,11.8
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,,Gipuzkoa,%,10.9
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,11.2
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,8.7
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,10.4
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,9.5
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,9.9
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,9.9
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,11.3
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,10.6
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,10.1
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,8.0
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,9.9
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,9.5
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,10.4
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,8.2
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,9.0
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,,%,9.2
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,9.1
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,7.3
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,10.0
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,9.1
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,9.1
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,8.3
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,6.3
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,7.4
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,8.3
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,9.7
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,10.3
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,8.4
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,7.3
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,7.1
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,9.5
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Araba/Álava,%,6.0
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,10.9
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,12.4
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,11.0
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,10.0
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,10.6
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,11.6
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,10.6
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,9.1
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,8.5
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,10.0
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,9.7
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,9.6
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,8.6
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,11.1
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,12.0
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Bizkaia,%,11.8
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,11.1
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,10.1
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,9.2
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,9.3
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,7.8
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,8.4
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,9.3
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,10.5
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,7.4
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,7.4
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,9.5
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,10.5
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,8.9
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,10.7
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,9.3
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Female,Gipuzkoa,%,8.7
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,9.6
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,9.6
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,10.1
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,10.6
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,10.8
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,9.9
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,9.7
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,9.0
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,10.5
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,10.5
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,10.6
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,12.0
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,9.8
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,11.2
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,11.1
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,,%,9.7
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,9.8
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,11.2
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,12.0
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,8.8
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,11.1
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,10.0
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,10.7
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,7.6
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,6.7
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,10.5
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,11.7
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,9.6
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,8.7
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,9.5
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,9.5
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Araba/Álava,%,8.9
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,10.4
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,11.6
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,10.4
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,9.8
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,10.0
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,9.9
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,10.3
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,8.4
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,10.0
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,9.9
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,11.0
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,10.7
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,10.2
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,9.2
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,10.0
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Bizkaia,%,11.0
+2022,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,9.8
+2020,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,11.0
+2016,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,9.7
+2021,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,10.6
+2011,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,10.3
+2015,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,10.9
+2023,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,11.4
+2018,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,9.7
+2013,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,10.3
+2024,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,13.2
+2014,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,12.2
+2025,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,11.4
+2010,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,11.7
+2017,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,9.7
+2012,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,7.9
+2019,Proportion of employed persons in the tourism industries relative to the total number of employed persons,Male,Gipuzkoa,%,11.3

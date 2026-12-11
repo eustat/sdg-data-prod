@@ -1,24 +1,38 @@
-Year,Value,Units,Series
-2022,1.07,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean
-2011,1.17,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean
-2016,1.0,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean
-2022,0.6,Ratioa,Diru-sarrera parekotasunaren indizea hezkuntza-jarduerak egitean (goiko eta beheko kintilak)
-2016,0.6,Ratioa,Diru-sarrera parekotasunaren indizea hezkuntza-jarduerak egitean (goiko eta beheko kintilak)
-2011,0.64,Ratioa,Diru-sarrera parekotasunaren indizea hezkuntza-jarduerak egitean (goiko eta beheko kintilak)
-2016,0.66,Ratioa,Osasun-parekotasunaren indizea hezkuntza-jarduerak egitean
-2022,0.7,Ratioa,Osasun-parekotasunaren indizea hezkuntza-jarduerak egitean
-2021,1.02,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2015,0.91,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2014,0.91,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2010,0.99,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2019,0.9,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2022,1.01,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2016,0.94,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2018,0.88,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2024,0.97,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2017,0.92,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2020,0.99,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2013,0.93,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2012,0.98,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2011,0.96,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
-2023,1.02,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak)
+Year,Value,Units,Series,Progress
+2020,1.06,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.06
+2012,0.97,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.0309278350515465
+2010,1.02,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.02
+2016,1.11,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.11
+2011,0.94,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.0638297872340423
+2018,1.01,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.01
+2023,1.12,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.12
+2013,1.08,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.08
+2024,1.13,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.13
+2017,1.04,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.04
+2014,1.09,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.09
+2015,1.15,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.15
+2025,1.1,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.1
+2021,1.11,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.11
+2019,1.07,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.07
+2022,1.15,Ratioa,Genero-parekotasunaren indizea hezkuntza-jarduerak egitean,1.15
+2011,0.64,Ratioa,Diru-sarrera parekotasunaren indizea hezkuntza-jarduerak egitean (goiko eta beheko kintilak),1.5625
+2022,0.6,Ratioa,Diru-sarrera parekotasunaren indizea hezkuntza-jarduerak egitean (goiko eta beheko kintilak),1.6666666666666667
+2016,0.6,Ratioa,Diru-sarrera parekotasunaren indizea hezkuntza-jarduerak egitean (goiko eta beheko kintilak),1.6666666666666667
+2016,0.66,Ratioa,Osasun-parekotasunaren indizea hezkuntza-jarduerak egitean,1.5151515151515151
+2022,0.7,Ratioa,Osasun-parekotasunaren indizea hezkuntza-jarduerak egitean,1.4285714285714286
+2021,1.02,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.02
+2020,0.99,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.0101010101010102
+2019,0.9,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.1111111111111112
+2017,0.92,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.0869565217391304
+2016,0.94,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.0638297872340423
+2015,0.91,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.0989010989010988
+2013,0.93,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.075268817204301
+2012,0.98,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.020408163265306
+2011,0.96,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.0416666666666667
+2010,0.99,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.0101010101010102
+2022,1.01,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.01
+2014,0.91,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.0989010989010988
+2018,0.88,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.1363636363636365
+2025,0.99,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.0101010101010102
+2024,0.97,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.0309278350515465
+2023,1.02,Ratioa,Bizileku-parekotasunaren indizea hezkuntza-jarduerak egitean (10.000 biztanletik gorako eta beherako udalerriak),1.02

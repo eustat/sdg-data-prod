@@ -20,23 +20,37 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Completion rate (lower secondary and upper secondary education)",
+                "Lower secondary education completion rate (people aged 18-20)",
+                "Upper secondary education completion rate (people aged 20-22)",
                 ""
               ]
             },
             "title": "Series"
           },
           {
-            "name": "Educacion",
+            "name": "Sexo",
             "type": "string",
             "constraints": {
               "enum": [
-                "Lower secondary",
-                "Upper secondary",
+                "Female",
+                "Male",
                 ""
               ]
             },
-            "title": "Educational level"
+            "title": "Sex"
+          },
+          {
+            "name": "Territorio",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "1.0",
+                "48.0",
+                "20.0",
+                ""
+              ]
+            },
+            "title": "Province"
           },
           {
             "name": "Units",

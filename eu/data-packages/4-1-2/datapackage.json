@@ -20,23 +20,37 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Amaiera-tasa (beheko bigarren hezkuntza eta goi-mailako bigarren hezkuntza)",
+                "Bigarren hezkuntzako lehen etaparen amaiera-tasa (18-20 urteko biztanleria)",
+                "Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria)",
                 ""
               ]
             },
             "title": "Seriea"
           },
           {
-            "name": "Educacion",
+            "name": "Sexo",
             "type": "string",
             "constraints": {
               "enum": [
-                "Behe-mailako bigarren hezkuntza",
-                "Goi-mailako bigarren hezkuntza",
+                "Emakumea",
+                "Gizona",
                 ""
               ]
             },
-            "title": "Hezkuntza-maila"
+            "title": "Sexua"
+          },
+          {
+            "name": "Territorio",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "1.0",
+                "48.0",
+                "20.0",
+                ""
+              ]
+            },
+            "title": "Lurralde historikoa"
           },
           {
             "name": "Units",

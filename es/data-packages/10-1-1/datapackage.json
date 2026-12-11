@@ -20,23 +20,15 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Tasa de crecimiento del gasto familiar per cápita",
-                "Tasa de crecimiento del ingreso familiar per cápita",
+                "Tasa de crecimiento del gasto per cápita de los hogares",
+                "Tasa de crecimiento del gasto per cápita de los hogares del 40 % más pobre",
+                "Tasa de crecimiento del ingreso per cápita de los hogares",
+                "Tasa de crecimiento del ingreso per cápita de los hogares del 40 % más pobre",
+                "Índice de crecimiento relativo de los ingresos del 40 % más pobre",
                 ""
               ]
             },
             "title": "Serie"
-          },
-          {
-            "name": "Ingreso_cuantil",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "El 40% más pobre",
-                ""
-              ]
-            },
-            "title": "Grupo de ingresos"
           },
           {
             "name": "Territorio",
@@ -57,6 +49,7 @@
             "constraints": {
               "enum": [
                 "%",
+                "Ratio",
                 ""
               ]
             },

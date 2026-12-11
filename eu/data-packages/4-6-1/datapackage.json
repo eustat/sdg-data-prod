@@ -16,16 +16,16 @@
             "title": "Urtea"
           },
           {
-            "name": "Competencia",
+            "name": "Series",
             "type": "string",
             "constraints": {
               "enum": [
-                "Matematika",
-                "Irakurmena",
+                "Irakurmenean gutxienez 2. gaitasun maila lortu duten 16 eta 65 urte bitarteko pertsonen proportzioa",
+                "Matematikan gutxienez 2. gaitasun maila lortu duten 16 eta 65 urte bitarteko pertsonen proportzioa",
                 ""
               ]
             },
-            "title": "Konpetentzia"
+            "title": "Seriea"
           },
           {
             "name": "Sexo",
@@ -61,5 +61,5 @@
   ],
   "profile": "data-package",
   "name": "4-6-1",
-  "title": "Helduen/gazteen alfabetatze-tasa"
+  "title": "a) alfabetatzean eta b) aritmetikan gutxienez gaitasun funtzionaleko maila finkoa lortu duen adin-talde jakin bateko biztanleriaren proportzioa, sexuaren arabera banakatuta"
 }

@@ -16,19 +16,19 @@
             "title": "Año"
           },
           {
-            "name": "ServBasico",
+            "name": "Series",
             "type": "string",
             "constraints": {
               "enum": [
-                "Electricidad",
-                "Conexión a internet",
-                "Baños separados por sexo",
-                "Agua potable",
-                "Lavado de manos",
+                "Proporción de escuelas con acceso a electricidad",
+                "Proporción de escuelas con conexión a internet",
+                "Proporción de escuelas con baños separados por sexo",
+                "Proporción de escuelas con suministro de agua potable",
+                "Proporción de escuelas con instalaciones para el lavado de manos",
                 ""
               ]
             },
-            "title": "Servicios básicos"
+            "title": "Serie"
           },
           {
             "name": "Units",
@@ -40,96 +40,6 @@
               ]
             },
             "title": "Unidad"
-          },
-          {
-            "name": "COL2",
-            "type": "number",
-            "constraints": {
-              "enum": [
-                ""
-              ]
-            },
-            "title": "COL2"
-          },
-          {
-            "name": "COL3",
-            "type": "number",
-            "constraints": {
-              "enum": [
-                ""
-              ]
-            },
-            "title": "COL3"
-          },
-          {
-            "name": "COL4",
-            "type": "number",
-            "constraints": {
-              "enum": [
-                ""
-              ]
-            },
-            "title": "COL4"
-          },
-          {
-            "name": "COL5",
-            "type": "number",
-            "constraints": {
-              "enum": [
-                ""
-              ]
-            },
-            "title": "COL5"
-          },
-          {
-            "name": "COL6",
-            "type": "number",
-            "constraints": {
-              "enum": [
-                ""
-              ]
-            },
-            "title": "COL6"
-          },
-          {
-            "name": "COL7",
-            "type": "number",
-            "constraints": {
-              "enum": [
-                ""
-              ]
-            },
-            "title": "COL7"
-          },
-          {
-            "name": "COL8",
-            "type": "number",
-            "constraints": {
-              "enum": [
-                ""
-              ]
-            },
-            "title": "COL8"
-          },
-          {
-            "name": "COL9",
-            "type": "number",
-            "constraints": {
-              "enum": [
-                ""
-              ]
-            },
-            "title": "COL9"
-          },
-          {
-            "name": "COL10",
-            "type": "number",
-            "constraints": {
-              "enum": [
-                ""
-              ]
-            },
-            "title": "COL10"
           },
           {
             "name": "Value",

@@ -12,12 +12,23 @@
         "fields": [
           {
             "name": "Year",
-            "type": "number",
+            "type": "integer",
             "title": "Urtea"
           },
           {
+            "name": "Units",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Logikoa (1 = Bai, -1 = Ez)",
+                ""
+              ]
+            },
+            "title": "Unitatea"
+          },
+          {
             "name": "Value",
-            "type": "number",
+            "type": "integer",
             "title": "Balioa"
           }
         ]

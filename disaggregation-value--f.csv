@@ -31,7 +31,8 @@ Indicator,Disaggregation combinations using this value
 #3-a-1,4
 #3-c-1,60
 #4-1-1,2
-#4-1-E1,1
+#4-1-2,8
+#4-1-E1,4
 #4-2-2,275
 #4-3-1,13
 #4-4-1,96
@@ -41,9 +42,10 @@ Indicator,Disaggregation combinations using this value
 #5-b-1,4
 #8-10-2,1
 #8-5-1,1
-#8-5-2,275
-#8-5-E1,275
+#8-5-2,279
+#8-5-E1,276
 #8-6-1,4
 #8-8-1,8
+#8-9-2,8
 #9-2-2,4
 #9-5-2,4

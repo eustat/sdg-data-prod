@@ -16,16 +16,16 @@
             "title": "Year"
           },
           {
-            "name": "Gasto",
+            "name": "Series",
             "type": "string",
             "constraints": {
               "enum": [
-                "Over 25%",
-                "Over 10%",
+                "Proportion of the population in households with health large expenditure exceeding 25 % of total household expenditure",
+                "Proportion of the population in households with health large expenditure exceeding 10 % of total household expenditure",
                 ""
               ]
             },
-            "title": "Expenditure"
+            "title": "Series"
           },
           {
             "name": "Units",

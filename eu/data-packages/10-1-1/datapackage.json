@@ -20,23 +20,15 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Familiako gastuaren hazkunde-tasa per capita",
-                "Familiako diru-sarreraren hazkunde-tasa per capita",
+                "Etxeko per capita gastuaren hazkunde-tasa",
+                "Etxeko per capita gastuaren hazkunde-tasa (biztanleriako % 40 txiroenak)",
+                "Etxeko per capita diru-sarreren hazkunde-tasa",
+                "Etxeko per capita diru-sarreren hazkunde-tasa (biztanleriako % 40 txiroenak)",
+                "% 40 txiroenen diru-sarreren hazkunde erlatiboaren indizea",
                 ""
               ]
             },
             "title": "Seriea"
-          },
-          {
-            "name": "Ingreso_cuantil",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "% 40 pobreena",
-                ""
-              ]
-            },
-            "title": "Diru-sarreren taldea"
           },
           {
             "name": "Territorio",
@@ -57,6 +49,7 @@
             "constraints": {
               "enum": [
                 "%",
+                "Ratioa",
                 ""
               ]
             },

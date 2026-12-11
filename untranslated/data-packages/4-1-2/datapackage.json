@@ -19,18 +19,31 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "SE_TOT_CPLR",
+                "EU_SE_TOT_CPLR_2",
+                "EU_SE_TOT_CPLR_3",
                 ""
               ]
             }
           },
           {
-            "name": "Educacion",
+            "name": "Sexo",
             "type": "string",
             "constraints": {
               "enum": [
-                "ISCED11_2",
-                "ISCED11_3",
+                "F",
+                "M",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Territorio",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "1.0",
+                "48.0",
+                "20.0",
                 ""
               ]
             }

@@ -16,16 +16,16 @@
             "title": "Urtea"
           },
           {
-            "name": "Competencia",
+            "name": "Series",
             "type": "string",
             "constraints": {
               "enum": [
-                "Irakurmena",
-                "Matematika",
+                "Irakurmenean gutxienez 2. gaitasun-maila lortu duten 15 urteko pertsonen proportzioa",
+                "Matematikan gutxienez 2. gaitasun-maila lortu duten 15 urteko pertsonen proportzioa",
                 ""
               ]
             },
-            "title": "Konpetentzia"
+            "title": "Seriea"
           },
           {
             "name": "Sexo",

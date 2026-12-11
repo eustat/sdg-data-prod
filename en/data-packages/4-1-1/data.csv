@@ -1,25 +1,27 @@
-Year,Type of skill,Sex,Units,Value
-2015,Reading,,%,82.6
-2012,Reading,,%,85.6
-2018,Reading,,%,77.0
-2022,Reading,,%,74.2
-2022,Reading,Female,%,80.1
-2015,Reading,Female,%,86.6
-2012,Reading,Female,%,90.1
-2018,Reading,Female,%,83.6
-2022,Reading,Male,%,68.3
-2015,Reading,Male,%,78.4
-2018,Reading,Male,%,70.2
-2012,Reading,Male,%,81.1
-2015,Mathematics,,%,80.5
-2012,Mathematics,,%,84.5
-2018,Mathematics,,%,81.9
-2022,Mathematics,,%,77.3
-2018,Mathematics,Female,%,83.4
-2022,Mathematics,Female,%,78.0
-2012,Mathematics,Female,%,83.4
-2015,Mathematics,Female,%,79.9
-2018,Mathematics,Male,%,80.3
-2015,Mathematics,Male,%,81.1
-2012,Mathematics,Male,%,85.6
-2022,Mathematics,Male,%,76.7
+Year,Series,Sex,Units,Value
+2012,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,,%,85.6
+2018,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,,%,77.0
+2025,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,,%,55.4
+2022,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,,%,74.2
+2015,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,,%,82.6
+2018,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,Female,%,83.6
+2015,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,Female,%,86.6
+2012,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,Female,%,90.1
+2022,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,Female,%,80.1
+2022,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,Male,%,68.3
+2015,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,Male,%,78.4
+2012,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,Male,%,81.1
+2018,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in reading,Male,%,70.2
+2018,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,,%,81.9
+2015,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,,%,80.5
+2022,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,,%,77.3
+2025,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,,%,69.3
+2012,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,,%,84.5
+2012,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,Female,%,83.4
+2015,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,Female,%,79.9
+2018,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,Female,%,83.4
+2022,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,Female,%,78.0
+2022,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,Male,%,76.7
+2012,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,Male,%,85.6
+2015,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,Male,%,81.1
+2018,Proportion of 15-year-olds who have achieved at least level 2 of proficiency in mathematics,Male,%,80.3

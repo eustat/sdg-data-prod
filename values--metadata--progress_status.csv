@@ -1,7 +1,9 @@
 Value,Number of indicators
-alcanzado,99
-noevaluado,14
+moderate_deterioration,20
+moderate_progress,13
+no_progress,8
+noevaluado,9
 notapplicable,9
-notstarted,82
-progreso,24
-retroceso,33
+notstarted,69
+significant_deterioration,27
+significant_progress,106

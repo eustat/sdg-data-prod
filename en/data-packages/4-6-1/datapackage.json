@@ -16,16 +16,16 @@
             "title": "Year"
           },
           {
-            "name": "Competencia",
+            "name": "Series",
             "type": "string",
             "constraints": {
               "enum": [
-                "Functional numeracy",
-                "Functional literacy",
+                "Proportion of people aged 16–65 who have achieved at least level 2 of proficiency in reading",
+                "Proportion of people aged 16–65 who have achieved at least level 2 of proficiency in mathematics",
                 ""
               ]
             },
-            "title": "Type of skill"
+            "title": "Series"
           },
           {
             "name": "Sexo",

@@ -16,6 +16,18 @@
             "title": "Urtea"
           },
           {
+            "name": "Series",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Batez besteko egun batean etxeari eta familiari eskainitako denbora",
+                "Genero-parekotasunaren indizea etxeari eta familiari eskainitako batez besteko denboran",
+                ""
+              ]
+            },
+            "title": "Seriea"
+          },
+          {
             "name": "Sexo",
             "type": "string",
             "constraints": {
@@ -46,14 +58,20 @@
             "constraints": {
               "enum": [
                 "Minutuak",
+                "Ratioa",
                 ""
               ]
             },
             "title": "Unitatea"
           },
           {
+            "name": "Progress",
+            "type": "string",
+            "title": "Progress"
+          },
+          {
             "name": "Value",
-            "type": "integer",
+            "type": "number",
             "title": "Balioa"
           }
         ]
